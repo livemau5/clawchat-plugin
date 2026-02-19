@@ -1,0 +1,27 @@
+{
+  "name": "clawchat-mobile",
+  "version": "0.1.0",
+  "description": "OpenClaw channel plugin — bridges mobile ClawChat app via cloud relay",
+  "type": "module",
+  "main": "dist/index.js",
+  "scripts": {
+    "build": "tsc",
+    "dev": "tsc --watch"
+  },
+  "dependencies": {
+    "ws": "^8.18.0"
+  },
+  "devDependencies": {
+    "typescript": "^5.5.0",
+    "@types/ws": "^8.5.10",
+    "@types/node": "^20.14.0"
+  },
+  "peerDependencies": {
+    "openclaw": "*"
+  },
+  "openclaw": {
+    "extensions": [
+      "./index.ts"
+    ]
+  }
+}

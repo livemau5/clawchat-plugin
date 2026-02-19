@@ -1,0 +1,9 @@
+{
+  "id": "clawchat-mobile",
+  "channels": ["clawchat-mobile"],
+  "configSchema": {
+    "type": "object",
+    "additionalProperties": false,
+    "properties": {}
+  }
+}
